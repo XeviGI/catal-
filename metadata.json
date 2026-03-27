@@ -1,0 +1,5 @@
+{
+  "name": "Gestor d'Avaluació Llengua Catalana 6è",
+  "description": "Aplicació per avaluar les competències específiques i criteris de Llengua Catalana (5è-6è) amb sincronització amb Google Sheets.",
+  "requestFramePermissions": []
+}
